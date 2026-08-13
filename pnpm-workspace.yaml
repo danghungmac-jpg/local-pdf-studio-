@@ -1,0 +1,6 @@
+allowBuilds:
+  "@napi-rs/canvas": true
+  electron: true
+  electron-winstaller: true
+  esbuild: true
+  sharp: true
